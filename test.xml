@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test suite">
+    <test verbose="2" preserve-order="true" name="C:\\chormedriver.old\\chromedriver.exe">
+    <classes>
+<!--        <class name="Day42.OrangeHRMTestCase"/>-->
+<!--       <class name="Day43.AnnotationDemo"/>-->
+<!--        <class name="Day43.AllAnnotation"></class>-->
+<!--        <class name="Day43.c1"/>-->
+<!--        <class name="Day43.AssertionsDemo"></class>-->
+<!--        <class name="Day43.HardAssertion"></class>-->
+<!--        <class name="Day43.HardVsSoftAssertion"></class>-->
+        <class name="Day44.DependencyMethods"></class>
+    </classes>
+    </test>
+</suite>

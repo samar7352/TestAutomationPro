@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test suite">
+    <test verbose="2" preserve-order="true" name="C:\\chormedriver.old\\chromedriver.exe">
+        <groups>
+            <run>
+                <include name="functional"/>
+<!--                <exclude name="functional"></exclude>-->
+            </run>
+        </groups>
+        <classes>
+            <class name="Day44.LoginTest"></class>
+            <class name="Day44.signupTest"></class>
+            <class name="Day44.PaymentTest"></class>
+        </classes>
+    </test>
+</suite>
